@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Макет по образцу</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: 520px 520px;
+      grid-template-rows: auto auto auto auto;
+      gap: 10px;
+      width: fit-content;
+    }
+
+    /* Общие стили для всех блоков */
+    .container > div {
+      color: white;
+      font-weight: bold;
+      font-size: 26px;
+      border-radius: 8px;
+    }
+
+    .wide, .full, .bottom, .large, .footer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .wide {
+      background-color: rgb(0, 196, 72);
+      grid-column: 1 / 2;
+      grid-row: 1 / 2;
+      height: 130px;
+    }
+
+    .full {
+      background-color: rgb(231, 199, 14);
+      color: black;
+      grid-column: 2 / 3;
+      grid-row: 1 / 2;
+      height: 130px;
+    }
+
+    .bottom {
+      background-color: rgb(255, 166, 0);
+      grid-column: 1 / 3;
+      grid-row: 2 / 3;
+      height: 100px;
+    }
+
+    .large {
+      background-color: rgb(228, 87, 157);
+      grid-column: 1 / 2;
+      grid-row: 3 / 5;
+      height: 220px;
+      width: 250px;
+    }
+
+    .footer {
+      background-color: rgb(83, 169, 240);
+      grid-column: 3 / 4;
+      grid-row: 5 / 6; 
+      padding: 10px;
+      font-size: 16px;
+      align-self: start;
+      justify-self: end;
+      width: 150px;
+      height: 40px; 
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="wide">Широкий блок</div>
+    <div class="full">Во всю ширину</div>
+    <div class="bottom">Нижний блок</div>
+    <div class="large">Большой блок</div>
+    <div class="footer">Футер</div>
+  </div>
+</body>
+</html>
